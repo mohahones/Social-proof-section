@@ -1,0 +1,245 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color: hsl(300, 43%, 22%);
+}
+
+body {
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'League Spartan';
+}
+
+main {
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    background-image: url(images/bg-pattern-top-mobile.svg);
+}
+
+.header h1 {
+    padding: 0 20%;
+    color: var(--color);
+    font-weight: 800;
+}
+
+.header p {
+    padding: 0 7%;
+    line-height: 1.5;
+    color: hsl(303, 10%, 53%);
+    font-size: 15px;
+}
+
+.stars {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    line-height: 1.5;
+}
+
+.stars p {
+    color: var(--color);
+    font-weight: 800;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url(images/bg-pattern-bottom-mobile.svg);
+}
+
+.colton {
+    background-color: var(--color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 10%;
+}
+
+.Irene {
+    background-color: var(--color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 10%;
+}
+
+.Anne {
+    background-color: var(--color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 10%;
+}
+
+.img-personal img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.img-personal {
+    display: flex;
+    gap: 20px;
+}
+
+.verified {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.verified h3:first-child {
+    color: hsl(300, 24%, 96%);
+}
+
+.verified h3:last-child {
+    color: hsl(333, 80%, 67%);
+    font-weight: 400;
+}
+
+.card p {
+    color: hsl(300, 24%, 96%);
+    line-height: 1.5;
+}
+
+@media (min-width:920px) {
+    main {
+        max-width: 920px;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+
+    }
+
+    .colton {
+        max-width: calc(920px/3);
+        padding: 5%;
+    }
+
+    .Irene {
+        max-width: calc(920px/3);
+        padding: 5%;
+    }
+
+    .Anne {
+        max-width: calc(920px/3);
+        padding: 5%;
+    }
+}
+
+@media (min-width:1200px) {
+    body {
+        height: 100vh;
+    }
+
+    main {
+        max-width: 1200px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: flex-end;
+
+    }
+
+    .header {
+        max-width: calc(1200px/2);
+    }
+
+    .header h1 {
+        max-width: calc(1200px/2);
+        padding: 0 40% 0 0;
+        font-size: 40px;
+        text-align: initial;
+    }
+
+    .header p {
+        max-width: calc(1200px/2);
+        padding: 0 40% 0 0;
+        text-align: initial;
+    }
+
+    .stars {
+        max-width: calc(1200px/2);
+        padding-bottom: 3%;
+        line-height: 2;
+    }
+
+    .stars p {
+        padding-bottom: 1%;
+    }
+
+    .reviews {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding-right: 45%;
+    }
+
+    .report {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding-right: 25%;
+    }
+
+    .best-tech {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding-right: 15%;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .colton {
+        max-width: calc(1200px/3);
+        padding: 5%;
+        margin-bottom: 4%;
+    }
+
+    .Irene {
+        max-width: calc(1200px/3);
+        padding: 5%;
+        margin: 2% 0 2% 0;
+    }
+
+    .Anne {
+        max-width: calc(1200px/3);
+        padding: 5%;
+        margin-top: 4%;
+    }
+}
